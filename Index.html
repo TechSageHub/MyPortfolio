@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abdul Mannan Ilyas | Backend .NET Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Abdul Mannan Ilyas, a backend .NET developer building scalable systems with ASP.NET Core, EF Core, and SQL Server."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-glow page-glow-one"></div>
+  <div class="page-glow page-glow-two"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark">AI</span>
+        <span class="brand-text">
+          <strong>Abdul Mannan Ilyas</strong>
+          <span>.NET Backend Portfolio</span>
+        </span>
+      </a>
+
+      <nav class="main-nav">
+        <button class="menu-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+          <i class="fa fa-bars"></i>
+        </button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container section-shell">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Available for internships and collaborative builds</p>
+        <h1>Designing resilient .NET systems with a polished product mindset.</h1>
+        <p class="hero-lead">
+          I build scalable backend platforms, clean APIs, and database-driven workflows with ASP.NET Core,
+          Entity Framework Core, and SQL Server.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#contact"><i class="fa-regular fa-paper-plane"></i>Contact Me</a>
+          <a class="btn secondary" href="#projects"><i class="fa-solid fa-layer-group"></i>View Projects</a>
+          <a class="btn glass" href="#" onclick="downloadCV(event)"><i class="fa-solid fa-file-arrow-down"></i>Download CV</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <strong>3+</strong>
+            <span>Production-style builds and study projects</span>
+          </div>
+          <div class="metric-card">
+            <strong>Core Stack</strong>
+            <span>ASP.NET Core, EF Core, SQL Server, REST APIs</span>
+          </div>
+          <div class="metric-card">
+            <strong>Focus</strong>
+            <span>Maintainable architecture and scalable backend workflows</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal>
+        <div class="hero-card glass-panel">
+          <div class="hero-card-top">
+            <span class="status-pill"><i class="fa-solid fa-circle"></i>Building live systems</span>
+            <span class="mini-chip">Lagos, Nigeria</span>
+          </div>
+
+          <div class="profile-shell">
+            <img
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43b?auto=format&fit=crop&w=900&q=80"
+              alt="Portrait placeholder"
+              class="profile-img"
+              loading="eager"
+            />
+            <div class="profile-badge">Backend .NET Developer</div>
+          </div>
+
+          <div class="profile-content">
+            <h2>Abdul Mannan Ilyas</h2>
+            <p>
+              Computer Science student focused on backend engineering, practical problem solving, and
+              shipping clean full-stack experiences from strong server-side foundations.
+            </p>
+          </div>
+
+          <div class="profile-stack">
+            <span>C#</span>
+            <span>ASP.NET Core</span>
+            <span>EF Core</span>
+            <span>SQL Server</span>
+          </div>
+
+          <div class="profile-links">
+            <a href="mailto:ilyasabdulmannan@gmail.com" title="Email"><i class="fa fa-envelope"></i></a>
+            <a href="https://github.com/TechSageHub" target="_blank" rel="noreferrer" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/abdul-mannan-ilyas-438197350" target="_blank" rel="noreferrer" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container section-shell">
+      <div class="section-heading" data-reveal>
+        <p class="section-kicker">About</p>
+        <h2>Backend engineering with long-term thinking.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-story glass-panel" data-reveal>
+          <p>
+            I'm a 100-level Computer Science student building serious backend systems early. My work centers
+            on maintainable APIs, role-based platforms, data modeling, and practical developer workflows that
+            can scale beyond classroom demos.
+          </p>
+          <p>
+            I enjoy turning complex requirements into structured solutions with ASP.NET Core MVC, Entity
+            Framework Core, and SQL Server, while keeping usability and performance in view.
+          </p>
+          <p>
+            Currently, I'm developing the MGQS Portal, a student management and attendance platform with
+            authentication, quizzes, dashboards, and QR-powered attendance tracking.
+          </p>
+        </div>
+
+        <aside class="quick-facts glass-panel" data-reveal>
+          <h3>Quick Facts</h3>
+          <ul>
+            <li><span>Location</span><strong>Lagos, Nigeria</strong></li>
+            <li><span>Education</span><strong>B.Sc. Computer Science, 100 Level</strong></li>
+            <li><span>Strength</span><strong>Backend systems and API architecture</strong></li>
+            <li><span>Workflow</span><strong>Git, GitHub, Visual Studio, VS Code</strong></li>
+            <li><span>Interests</span><strong>.NET, databases, scalable product engineering</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="skills" class="skills container section-shell">
+      <div class="section-heading" data-reveal>
+        <p class="section-kicker">Capabilities</p>
+        <h2>Tools and technologies I use to ship backend products.</h2>
+      </div>
+
+      <div class="skill-grid">
+        <article class="skill-card glass-panel" data-reveal>
+          <span class="skill-icon"><i class="fa-solid fa-code"></i></span>
+          <h3>Languages</h3>
+          <p>C#, JavaScript, HTML, CSS</p>
+        </article>
+
+        <article class="skill-card glass-panel" data-reveal>
+          <span class="skill-icon"><i class="fa-solid fa-database"></i></span>
+          <h3>Databases</h3>
+          <p>SQL Server, MySQL, Entity Framework Core</p>
+        </article>
+
+        <article class="skill-card glass-panel" data-reveal>
+          <span class="skill-icon"><i class="fa-solid fa-server"></i></span>
+          <h3>Backend</h3>
+          <p>ASP.NET Core MVC, REST APIs, LINQ, authentication flows</p>
+        </article>
+
+        <article class="skill-card glass-panel" data-reveal>
+          <span class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+          <h3>Tooling</h3>
+          <p>Git, GitHub, Visual Studio, VS Code, Cloudinary</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container section-shell">
+      <div class="section-heading" data-reveal>
+        <p class="section-kicker">Selected Work</p>
+        <h2>Project cards rebuilt to feel like premium product showcases.</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project glass-panel" data-reveal>
+          <div class="project-media media-mgqs">
+            <div class="project-orb"></div>
+            <span class="project-label">Flagship Platform</span>
+            <div class="project-screen">
+              <span class="screen-top"></span>
+              <span class="screen-line wide"></span>
+              <span class="screen-line"></span>
+              <span class="screen-grid"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-heading">
+              <h3>MGQS Portal</h3>
+              <span class="project-year">2025</span>
+            </div>
+            <p>
+              A student management and attendance system with authentication, quizzes, dashboards, and QR-based
+              camp attendance workflows.
+            </p>
+            <div class="project-tags">
+              <span>ASP.NET Core</span>
+              <span>SQL Server</span>
+              <span>QR Attendance</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn secondary small" href="#" target="_blank" rel="noreferrer">Live Demo</a>
+              <a class="btn primary small" href="https://github.com/TechSageHub" target="_blank" rel="noreferrer">View Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project glass-panel" data-reveal>
+          <div class="project-media media-employee">
+            <div class="project-orb"></div>
+            <span class="project-label">Operations Tool</span>
+            <div class="project-screen alt">
+              <span class="screen-top"></span>
+              <span class="screen-line wide"></span>
+              <span class="screen-line short"></span>
+              <span class="screen-grid cards"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-heading">
+              <h3>Employee Management System</h3>
+              <span class="project-year">2025</span>
+            </div>
+            <p>
+              A CRUD platform for managing employees, addresses, and media uploads with Cloudinary integration
+              and clean EF Core data handling.
+            </p>
+            <div class="project-tags">
+              <span>EF Core</span>
+              <span>Cloudinary</span>
+              <span>Admin CRUD</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn secondary small" href="#" target="_blank" rel="noreferrer">Live Demo</a>
+              <a class="btn primary small" href="https://github.com/TechSageHub" target="_blank" rel="noreferrer">View Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project glass-panel" data-reveal>
+          <div class="project-media media-lab">
+            <div class="project-orb"></div>
+            <span class="project-label">Exploration Lab</span>
+            <div class="project-screen slim">
+              <span class="screen-top"></span>
+              <span class="screen-line wide"></span>
+              <span class="screen-line"></span>
+              <span class="screen-grid dots"></span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-heading">
+              <h3>Other Projects</h3>
+              <span class="project-year">Ongoing</span>
+            </div>
+            <p>
+              Smaller utilities, APIs, automation scripts, and structured learning builds used to sharpen
+              architecture, debugging, and engineering discipline.
+            </p>
+            <div class="project-tags">
+              <span>APIs</span>
+              <span>Automation</span>
+              <span>Best Practices</span>
+            </div>
+            <div class="project-actions">
+              <a class="btn secondary small" href="#" target="_blank" rel="noreferrer">Live Demo</a>
+              <a class="btn primary small" href="https://github.com/TechSageHub" target="_blank" rel="noreferrer">View Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container section-shell">
+      <div class="section-heading" data-reveal>
+        <p class="section-kicker">Contact</p>
+        <h2>Let's build something structured, scalable, and useful.</h2>
+      </div>
+
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form glass-panel" data-reveal>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="6" placeholder="Write your message" required></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Send Message</button>
+            <button class="btn secondary" type="reset">Reset</button>
+          </div>
+
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-info glass-panel" data-reveal>
+          <h3>Get in touch</h3>
+          <p>I'm open to internships, collaborations, and backend-focused product work.</p>
+          <div class="contact-list">
+            <a href="mailto:ilyasabdulmannan@gmail.com"><i class="fa fa-envelope"></i>ilyasabdulmannan@gmail.com</a>
+            <a href="https://github.com/TechSageHub" target="_blank" rel="noreferrer"><i class="fab fa-github"></i>github.com/TechSageHub</a>
+            <a href="https://linkedin.com/in/abdul-mannan-ilyas-438197350" target="_blank" rel="noreferrer"><i class="fab fa-linkedin-in"></i>linkedin.com/in/abdul-mannan-ilyas-438197350</a>
+            <span><i class="fa-solid fa-location-dot"></i>Lagos, Nigeria</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Abdul Mannan Ilyas. Built with HTML, CSS, and JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
